@@ -36,4 +36,12 @@ String text = ("блок кода");
 ```
 [Ссылка](https://github.com/Pibody12)
 
+<details><summary>A dropdown list for markdown</summary>
+
+   1. First item must be preceeded with an empty line.
+   1. Markdown renders **perfectly**.
+   1. Extra item.
+
+</details>
+
 ![img.png](https://images.meme-arsenal.com/0e0bb66045105fa5cadfb6f974d9e636.jpg)
